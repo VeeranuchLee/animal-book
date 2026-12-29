@@ -52,26 +52,54 @@
 //        deliberately NOT listed -- rooms are not precached at all, for the two reasons
 //        in the header above, and a room's sibling guard is stored by the fetch handler
 //        the first time the room is opened. Do not add the clips or the bed, either.
-const CACHE_NAME = "animal-book-v8";
+// v9 2026-12-28: the village map with its zones and garden paths, the room directory, the space
+//        visitors, Mountain & moor, the new storyteller, and simpler words in three older rooms.
+const CACHE_NAME = "animal-book-v9";
 
 /* The book's front door and the pictures it presents. Every one of these is in
    .publish-manifest's [ship] section under index.html, tap-zoom-guard.js and
-   assets/landing/**. */
+   assets/landing/ or assets/visitors/. */
 const APP_FILES = [
   "./",
   "./index.html",
   "./cg-back.css",
   "./cg-update.js",
   "./tap-zoom-guard.js",
-  "./assets/landing/background.webp",
-  "./assets/landing/rainforest.webp",
-  "./assets/landing/home-and-pets.webp",
-  // 2026-10-04: the Farm card picture (front door gained its third room). Listed here so
-  // an offline install shows the whole front door, same as the two above. CACHE_NAME is
-  // deliberately still v4 in this change: the bump is the release turn's one act, with
-  // the farm narration render, per the 2026-10-01 work-progress entry -- and publish-app.sh
-  // stage 5 refuses to ship anything until that bump happens anyway.
-  "./assets/landing/farm.webp",
+  // 2026-12-28: the front door is the world map, its zones and the room directory.
+  "./assets/landing/world-land.webp",
+  "./assets/landing/world-port.webp",
+  "./assets/landing/home-and-farm-1-land.webp",
+  "./assets/landing/home-and-farm-1-port.webp",
+  "./assets/landing/garden-and-woods-1-land.webp",
+  "./assets/landing/garden-and-woods-1-port.webp",
+  "./assets/landing/wild-lands-1-land.webp",
+  "./assets/landing/wild-lands-1-port.webp",
+  "./assets/landing/rooms/home-and-pets.webp",
+  "./assets/landing/rooms/city-park.webp",
+  "./assets/landing/rooms/farm.webp",
+  "./assets/landing/rooms/underground-leaf-litter.webp",
+  "./assets/landing/rooms/rainforest.webp",
+  "./assets/landing/rooms/mountain.webp",
+  "./assets/visitors/astronaut-green-a.webp",
+  "./assets/visitors/astronaut-green-b.webp",
+  "./assets/visitors/cheer-pink-a.webp",
+  "./assets/visitors/cheer-pink-b.webp",
+  "./assets/visitors/book-reader-a.webp",
+  "./assets/visitors/book-reader-b.webp",
+  "./assets/visitors/suited-teal-a.webp",
+  "./assets/visitors/suited-teal-b.webp",
+  "./assets/visitors/fluffy-gold-a.webp",
+  "./assets/visitors/fluffy-gold-b.webp",
+  "./assets/visitors/winged-violet-a.webp",
+  "./assets/visitors/winged-violet-b.webp",
+  "./assets/visitors/orange-waver-a.webp",
+  "./assets/visitors/orange-waver-b.webp",
+  "./assets/visitors/hoodie-teal-a.webp",
+  "./assets/visitors/hoodie-teal-b.webp",
+  "./assets/visitors/star-antenna-gold-a.webp",
+  "./assets/visitors/star-antenna-gold-b.webp",
+  "./assets/visitors/saucer-peek-green-a.webp",
+  "./assets/visitors/saucer-peek-green-b.webp",
 ];
 
 self.addEventListener("install", (event) => {
