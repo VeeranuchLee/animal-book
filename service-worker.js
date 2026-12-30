@@ -54,7 +54,7 @@
 //        the first time the room is opened. Do not add the clips or the bed, either.
 // v9 2026-12-28: the village map with its zones and garden paths, the room directory, the space
 //        visitors, Mountain & moor, the new storyteller, and simpler words in three older rooms.
-const CACHE_NAME = "animal-book-v9";
+const CACHE_NAME = "animal-book-v10";
 
 /* The book's front door and the pictures it presents. Every one of these is in
    .publish-manifest's [ship] section under index.html, tap-zoom-guard.js and
